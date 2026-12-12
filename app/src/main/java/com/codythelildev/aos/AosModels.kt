@@ -16,7 +16,7 @@ enum class IosTarget(
         shortDeviceName = "iPhone 5",
         deviceModel = "iPhone 5 (iPhone5,2)",
         boardConfig = "n42ap",
-        ipswUrl = "https://secure-appldnld.apple.com/iOS6.1/091-2611.20130502.3232A/iPhone5,2_6.1.4_10B350_Restore.ipsw",
+        ipswUrl = "https://secure-appldnld.apple.com/iOS6.1/091-3423.20130502.Tr3Lz/iPhone5,2_6.1.4_10B350_Restore.ipsw",
         defaultRamMb = 1024,
         supportsCydia = true
     ),
